@@ -1,0 +1,15 @@
+._overflow-elipsis,
+._overflow-hidden {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+._overflow-x {
+  overflow-x: auto;
+}
+
+._flex-no-wrap {
+  flex-wrap: nowrap !important;
+  overflow-x: auto;
+}

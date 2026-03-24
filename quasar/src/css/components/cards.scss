@@ -1,0 +1,16 @@
+.design-card {
+  border-left: 3px solid $primary;
+}
+
+.w-card-xs { max-width: 220px; width: 100%; }
+.w-card-sm { max-width: 280px; width: 100%; }
+.w-card-md { max-width: 320px; width: 100%; }
+.w-card    { max-width: 360px; width: 100%; }
+.w-card-lg { max-width: 420px; width: 100%; }
+.w-card-xl { max-width: 540px; width: 100%; }
+
+.card-rounded { 
+  border-radius: 12px;
+  border-top-right-radius: 4px;
+  border-bottom-left-radius: 6px;
+}

@@ -1,0 +1,52 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.1 Chrome/142.0.7444.265 Electron/39.8.0 Safari/537.36" version="29.6.1">
+  <diagram name="Seite-1" id="plEcyW48jY8d1PgOn7t7">
+    <mxGraphModel dx="1584" dy="972" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="yEdsAfkImxNCpd5jpgZm-1" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="users" vertex="1">
+          <mxGeometry height="220" width="230" x="550" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="yEdsAfkImxNCpd5jpgZm-3" parent="yEdsAfkImxNCpd5jpgZm-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;ul&gt;&lt;li&gt;name&lt;/li&gt;&lt;li&gt;avatar&lt;/li&gt;&lt;li&gt;email&lt;/li&gt;&lt;li&gt;is_public&lt;/li&gt;&lt;li&gt;email_verified_at&lt;/li&gt;&lt;li&gt;archived_at&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="190" width="230" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="yEdsAfkImxNCpd5jpgZm-12" edge="1" parent="1" source="yEdsAfkImxNCpd5jpgZm-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="yEdsAfkImxNCpd5jpgZm-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yEdsAfkImxNCpd5jpgZm-13" connectable="0" parent="yEdsAfkImxNCpd5jpgZm-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1:n&lt;div&gt;cascade&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.4423" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yEdsAfkImxNCpd5jpgZm-6" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="user_communities" vertex="1">
+          <mxGeometry height="220" width="230" x="790" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="yEdsAfkImxNCpd5jpgZm-7" parent="yEdsAfkImxNCpd5jpgZm-6" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;ul&gt;&lt;li&gt;user_id&lt;/li&gt;&lt;li&gt;name&lt;/li&gt;&lt;li&gt;description&lt;/li&gt;&lt;li&gt;website&lt;/li&gt;&lt;li&gt;access_token&lt;/li&gt;&lt;li&gt;is_public&lt;/li&gt;&lt;li&gt;archived_at&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="190" width="230" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="yEdsAfkImxNCpd5jpgZm-11" edge="1" parent="1" source="yEdsAfkImxNCpd5jpgZm-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="yEdsAfkImxNCpd5jpgZm-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yEdsAfkImxNCpd5jpgZm-15" connectable="0" parent="yEdsAfkImxNCpd5jpgZm-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1:n&lt;div&gt;cascade&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1866" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yEdsAfkImxNCpd5jpgZm-8" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="user_community_memberships" vertex="1">
+          <mxGeometry height="220" width="230" x="370" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="yEdsAfkImxNCpd5jpgZm-9" parent="yEdsAfkImxNCpd5jpgZm-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;ul&gt;&lt;li&gt;user_id&lt;/li&gt;&lt;li&gt;community_id&lt;/li&gt;&lt;li&gt;privacy_enabled&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="190" width="230" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="yEdsAfkImxNCpd5jpgZm-10" edge="1" parent="1" source="yEdsAfkImxNCpd5jpgZm-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="yEdsAfkImxNCpd5jpgZm-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yEdsAfkImxNCpd5jpgZm-14" connectable="0" parent="yEdsAfkImxNCpd5jpgZm-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1:n&lt;div&gt;cascade&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0395" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

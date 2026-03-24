@@ -1,0 +1,47 @@
+/* Bright Design */
+.bg-bright {
+  background: #F3F4F6; // gray-100
+}
+
+/* Dark Design */
+.bg-dark {
+  background-color: #0F172A; // slate-900
+}
+
+.bg-none {
+  background-color: transparent;
+}
+
+.bg-dark-card {
+  background: linear-gradient(
+    145deg,
+    rgba(15, 23, 42, 0.92) 0%,   // slate-900
+    rgba(30, 41, 59, 0.88) 100%  // slate-800
+  );
+}
+
+
+
+/* Design */
+.bg-design-gardient {
+  background: linear-gradient(
+    #8B5CF6,  // violet-500
+    #4F46E5   // indigo-600
+  );
+}
+
+/* Modern brand gradient */
+.bg-design {
+  background: linear-gradient(
+    rgba(139, 92, 246, 1) 0%,   // violet-500
+    rgba(79, 70, 229, 1) 100%  // indigo-600
+  );
+}
+
+/* Transparent variant of brand gradient */
+.bg-design-transparent {
+  background: linear-gradient(
+    rgba(139, 92, 246, 0.85) 0%,   // violet-500 @ 85%
+    rgba(79, 70, 229, 0.85) 100%   // indigo-600 @ 85%
+  );
+}

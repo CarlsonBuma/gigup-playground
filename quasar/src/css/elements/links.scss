@@ -1,0 +1,25 @@
+$link-base: $primary;
+$link-hover: color.adjust($primary, $lightness: 8%);
+$link-active: color.adjust($primary, $lightness: -10%);
+$link-visited: color.adjust($primary, $lightness: -12%);
+
+.link {
+  color: $link-base;
+  text-decoration: none;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+
+  &:hover {
+    cursor: pointer;
+    color: $link-hover;
+    text-decoration: underline;
+    text-decoration-color: currentColor;
+  }
+
+  &:active {
+    color: $link-active;
+  }
+
+  &:visited {
+    color: $link-visited;
+  }
+}

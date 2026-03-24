@@ -1,0 +1,32 @@
+.__text-escape {
+  overflow-wrap: break-word;
+}
+
+._underline,
+._hover:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+._hover,
+._hover-mouse:hover {
+  cursor: pointer;
+}
+
+._text-focus,
+._text-uppercase {
+  text-transform: uppercase;
+}
+
+._text-cursive {
+  font-family: cursive;
+}
+
+._word-break {
+  word-break: break-all;
+}
+
+._text-break {
+  white-space: pre-wrap;
+  overflow: auto;
+}
